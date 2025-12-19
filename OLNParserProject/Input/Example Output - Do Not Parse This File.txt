@@ -1,0 +1,19 @@
+First name: Roger
+Last name: Test
+Middle name: Smith
+Race: White
+Sex: Male
+Date of Birth: 19351005
+Height: 5-10
+Weight: 200
+Hair color: Brown
+Eye color: Black
+OLN: 11677105
+Class: Regular Operator
+Expiration Date: 01092028
+Social Security Number: 123-45-6789
+Physical Street address: 377 Chester RD
+City: Medford
+State: NY
+Zip Code: 11790
+County: Suffolk
